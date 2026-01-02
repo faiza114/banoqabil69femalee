@@ -1,0 +1,288 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: #ffffffa9;
+    color: black;
+    text-align: center;
+    padding: 14px;
+}
+
+header nav ul li{
+    display: inline;
+    margin-left: 40px;
+}
+
+.hero{
+    text-align: center;
+    padding-top: 40px;
+    margin-bottom: 15px;
+}
+
+.hero h1{
+    margin-bottom: 10px;
+}
+
+.hero h5{
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+
+.parent-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Common button style*/
+.btn{
+    padding: 10px 22px;
+    font-size: 16px;
+    border-radius: 25px;     /*rounded shape*/
+    border: 2px solid #2c2581;
+    cursor: pointer;
+    font-size: 500;
+}
+
+/*Learn more button*/
+.learn-btn{
+    background-color: #2c2581;  /*blue*/
+    color: #ffffff;   /*white text*/
+}
+
+/*shop iphone button*/
+.shop-btn{
+    background-color: #ffffff;  /*white*/
+    color: #2c2581;  /*blue text*/
+}
+
+/* hover effect (optional) */
+.learn-btn:hover{
+    background-color: #004fa3;
+}
+
+.shop-btn:hover{
+    background-color: #eaf3ff;
+}
+
+.btn{
+    transition: all 0.3s ease;
+}
+
+.outer{
+    background-color: #ffffffa9;
+    color: black;
+    height: 80vh;
+    text-align: center;
+    padding-top: 40px;
+    margin-bottom: 15px;
+
+}
+
+.outer img{
+  width: 400px;
+  height: 300px;
+}
+
+.outerh1{
+    margin-bottom: 10px;
+}
+
+.outer h5{
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.hero{
+  background-color: #f5f5f7;  /* Light gray */
+}
+
+.outer{
+  background-color: #f5f5f7;  /* Light gray */
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: #f5f5f7; /* subtle background */
+}
+
+.box {
+  width: 48%;
+  background-color: #f0f0f0; /* light gray background like the ad */
+  color: #1d1d1f;
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.box h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.box h5 {
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: #6e6e73;
+}
+
+.parent-button {
+  margin: 20px 0;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.learn-btn {
+  background-color: #0071e3;
+  color: white;
+}
+
+.buy-btn {
+  background-color: white;
+  color: #0071e3;
+  border: 1px solid #0071e3; /*blue border*/
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 20px;
+}
+
+
+
+.swipe{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: #f5f5f7; /* subtle background */
+}
+
+.box {
+  width: 48%;
+  background-color: #f0f0f0; /* light gray background like the ad */
+  color: #1d1d1f;
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.box h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.box h5 {
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: #6e6e73;
+}
+
+.parent-button {
+  margin: 20px 0;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.learn-btn {
+  background-color: #0071e3;
+  color: white;
+}
+
+.buy-btn {
+  background-color: white;
+  color: #0071e3;
+  border: 1px solid #0071e3; /*blue border*/
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 20px;
+}
+
+.container{
+  perspective: 2000px;
+  width: 150px;
+  height: 400px;
+  left: 50px;
+  top: 50px;
+  transform:
+  translate(-50%, -50%);
+}
+
+.slider{
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.slides{
+  width: 150%;
+  height: 100%;
+  display: flex;
+  animation: slide 9s infinite;
+}
+
+.slides img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@keyframes slide {
+  0% { margin-left: 0; }
+  33% { margin-left: -100%; }
+  66% { margin-left: -200%; }
+  100% { margin-left: 0; }
+}
+
+/* Basic flexbox setup to make containers flexible */
+.container {
+  display: flex;
+  flex-wrap: wrap; /* allows items to wrap on smaller screens */
+  justify-content: space-between; /* manages space between items */
+}
+
+/* Media query to adjust styles for screens ≤ 425px wide */
+@media (max-width: 425px) {
+  .container {
+    flex-direction: column; /* stack items vertically on small screens */
+  }
+  .item {
+    font-size: 15px; /* adjust font size for tablets or small devices */
+    width: 100%; /* make items full-width */
+  }
+}
+
+
